@@ -6,6 +6,7 @@ import org.openqa.selenium.WebDriver;
 
 public class Config {
 	public static WebDriver driver;
+	public static WebDriver driver2;
 	public static void maximizeWindow () {
 		driver.manage().window().maximize();
 	}
